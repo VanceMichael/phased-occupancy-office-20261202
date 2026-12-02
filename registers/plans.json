@@ -1,0 +1,17 @@
+{
+  "facilities": [
+    {"id":"E-14","type":"egress","capacity":118},
+    {"id":"E-16","type":"egress","capacity":54},
+    {"id":"WC-8","type":"restroom","capacity":160},
+    {"id":"P-27","type":"power","capacity":100}
+  ],
+  "revisions": [
+    {"revision":"R8","effectiveFrom":"2027-03-01T00:00:00+08:00",
+     "spaces":[{"spaceId":"S101","label":"北厅"},{"spaceId":"S102","label":"北厅"},{"spaceId":"SHOP","label":"烘焙铺"},{"spaceId":"S2","label":"二层展区"},{"spaceId":"ST","label":"街面"}],
+     "accessEdges":[{"from":"S101","to":"ST","property":"E-14"},{"from":"S102","to":"ST","property":"E-16"},{"from":"SHOP","to":"ST","property":"E-14"},{"from":"S2","to":"S101","property":"E-14"}]},
+    {"revision":"R9","effectiveFrom":"2027-03-21T08:00:00+08:00",
+     "spaces":[{"spaceId":"W101","label":"北厅"},{"spaceId":"S102","label":"北厅"},{"spaceId":"SHOP","label":"烘焙铺"},{"spaceId":"S2","label":"二层展区"},{"spaceId":"ST","label":"街面"},{"spaceId":"SITE","label":"配电施工区"}],
+     "mapping":[{"oldSpace":"S101","newSpace":"W101","physicalChange":true},{"oldSpace":"SHOP","newSpace":"SHOP","physicalChange":false},{"oldSpace":"S102","newSpace":"S102","physicalChange":false}],
+     "accessEdges":[{"from":"W101","to":"SITE","property":"E-14"},{"from":"SITE","to":"ST","property":"E-14"},{"from":"S102","to":"ST","property":"E-16"},{"from":"SHOP","to":"S102","property":"E-16","fromTime":"2027-03-21T09:00:00+08:00","toTime":"2027-03-23T16:00:00+08:00"},{"from":"S2","to":"W101","property":"E-14"}]}
+  ]
+}

@@ -1,0 +1,3 @@
+record,tenant,scope,door,permitRef,credential,occurredAt,observedAt,direction
+L-68,T-28,public,SHOP,P-8,KC-SHOP-1,2027-03-21T09:01:30+08:00,2027-03-21T13:50:00+08:00,in
+L-77,T-29,public,S102,P-9,KC-HALL-1,2027-03-21T09:14:00+08:00,2027-03-21T09:14:10+08:00,in

@@ -1,0 +1,5 @@
+permitRef,authority,project,space,revision,use,validFrom,validTo,capacity,facilities
+P-8,Civic-K,B48,SHOP,R8,retail,2027-03-01T09:00:00+08:00,2027-04-01T19:00:00+08:00,23,E-14|WC-8|P-27
+P-9,Civic-K,B48,S102,R8,retail,2027-03-01T09:00:00+08:00,2027-04-01T19:00:00+08:00,18,E-16|WC-8
+P-11,Planning-L,B48,S2,R9,exhibition,2027-03-22T09:00:00+08:00,2027-03-30T19:00:00+08:00,35,E-14|WC-8|P-27
+P-13,Civic-K,B48,SITE,R9,construction,2027-03-21T08:00:00+08:00,2027-03-24T19:00:00+08:00,8,E-14
